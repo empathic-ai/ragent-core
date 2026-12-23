@@ -14,6 +14,7 @@ dynamic_linking = ["bevy?/dynamic_linking"]
 
 [dependencies]
 documented = "0.1.2"
+rust_decimal = "1.36"
 serde = { version = "1.0.149", features = ["derive"] }
 uuid = { version = "1.13", features = ["v4"] }
 bevy = { git = "https://github.com/empathic-ai/bevy.git", branch = "upgrade/0.20.1", default-features = false, optional = true }
